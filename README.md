@@ -30,5 +30,32 @@ bash ../ft_boilerplate/create.sh
 
 Requires Bash, Git, curl, and access to the referenced GitHub repositories.
 
+## Starter code
+
+The repository includes the generated entry-point template in [files/main.c](files/main.c):
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+	printf("Hello World!\n");
+	return (0);
+}
+```
+
+Verified locally by compiling that template directly:
+
+```sh
+cc -Wall -Wextra -Werror files/main.c -o demo
+./demo
+```
+
+```text
+Hello World!
+```
+
+The network-dependent generator itself was not exercised; the local template was compiled.
+
 > [!NOTE]
 > The script references a separate historical template repository. Check that those URLs still exist before relying on the generator.
