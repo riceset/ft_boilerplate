@@ -1,33 +1,34 @@
-# ft_boilerplate
-A basic shell script that creates the basic structure for a 42 project.
+<h1 align="center">ft_boilerplate</h1>
 
-## Getting started
-First, clone this repository and `cd` into it:
+<p align="center"><b><i>Scaffold a C project with a simple interactive shell script.</i></b></p>
 
-```zsh
-$ git clone https://github.com/riceset/ft_boilerplate; cd ft_boilerplate
-```
+## What it creates
 
-Give the permissions to execute the file:
-
-```zsh
-chmod +x ft_boilerplate
-```
-
-Now, move the file to an empty folder to start a new project:
-
-```zsh
-mkdir push_swap
-mv create.sh push_swap
-./create.sh
-```
-
-It will create the folder structure and import some files:
-```
+```text
 .
-├── includes
-├── libraries
-├── sources
+├── includes/
+├── libraries/
+│   └── libft/
+├── sources/
 │   └── main.c
-└── Makefile
+├── Makefile
+└── .gitignore
 ```
+
+The script asks for a GitHub username, the name of your libft repository, and whether to clone using HTTPS or SSH. It then clones the library and downloads starter files.
+
+## Run it
+
+Clone the generator, then create a separate, empty destination directory. Run the script from that directory (not an existing project, because starter files may be overwritten).
+
+```sh
+git clone https://github.com/riceset/ft_boilerplate.git
+mkdir my-c-project
+cd my-c-project
+bash ../ft_boilerplate/create.sh
+```
+
+Requires Bash, Git, curl, and access to the referenced GitHub repositories.
+
+> [!NOTE]
+> The script references a separate historical template repository. Check that those URLs still exist before relying on the generator.
