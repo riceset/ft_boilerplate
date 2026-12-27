@@ -2,6 +2,11 @@
 
 <p align="center"><b><i>Scaffold a C project with a simple interactive shell script.</i></b></p>
 
+<p align="center"><img src="docs/assets/demo.png" alt="Actual output of the compiled starter C file; the network-dependent generator was not run." width="760"></p>
+
+*Actual output of the compiled starter C file; the network-dependent generator was not run. Terminal transcript rendered as PNG.*
+
+
 ## What it creates
 
 ```text
